@@ -25,7 +25,7 @@ At the same time, Uranus IDE is designed for **all RTL language communities worl
 
 ### Main Project
 🔗 **Uranus IDE (National & RTL-first IDE)**  
-https://github.com/USERNAME/uranus
+https://github.com/atila-gh/Uranus-IDE
 
 ---
 
